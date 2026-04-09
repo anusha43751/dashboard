@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Security Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            margin-top: 80px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            width: 350px;
+            margin: auto;
+            border-radius: 15px;
+            box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 5px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .green {
+            background-color: #28a745;
+            color: white;
+        }
+
+        .blue {
+            background-color: #007bff;
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <h2>🔐 Security Dashboard</h2>
+
+        <p><b>OS:</b> {{os_name}}</p>
+        <p><b>Status:</b> {{status}}</p>
+        <p><b>Alerts:</b> {{alerts}}</p>
+
+        <form action="/secure" method="post">
+            <button class="green">Apply Hardening</button>
+        </form>
+
+        <a href="/report">
+            <button class="blue">Download Report</button>
+        </a>
+
+    </div>
+</div>
+
+</body>
+</html>
